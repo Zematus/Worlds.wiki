@@ -1,4 +1,4 @@
-TODO: Format this for wiki
+Wiki sucks for notes. Going back to txt file...
 
 BUGS:
 Cleanup rules: Prioritize bugs first by rating bucket (HIGH,MED,LOW) then within each bucket by date from older to newer. When finishing up with all HIGHs, graduate the oldest MED to HIGH and the three oldest LOWs to MEDs then re-sort the MEDs by date.
