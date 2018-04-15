@@ -75,6 +75,7 @@ Decisions Infrastructure (0.03):
 	- Cultural Preferences
 
 - Cultural Preferences
+	- Openness
 	- Acculturation
 	- Aggressiveness/Passiveness
 	- Tolerant/Intolerant
