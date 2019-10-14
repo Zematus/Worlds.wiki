@@ -1,5 +1,3 @@
-# Polities
-
 Polities is a coined name of the political entities, and as of 0.3.2 are only tribes. They can expand, attack each other, have leaders, have technology, and separate into different "Polities".
 
 ## Appearing and Appearance
