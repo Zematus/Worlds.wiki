@@ -1,7 +1,10 @@
-* [Home](https://github.com/Zematus/Worlds/wiki)
-* Maps
-  * Heightmap
-  * Map Editor
-  * [Views](https://github.com/Zematus/Worlds/wiki/Views)
+#### [Home](https://github.com/Zematus/Worlds/wiki)  
+#### Gameplay
 * [Polities](https://github.com/Zematus/Worlds/wiki/Polities)
-* Updates
+
+#### Maps
+* Heightmap
+* Map Editor
+* [Views](https://github.com/Zematus/Worlds/wiki/Views)
+
+#### Updates
