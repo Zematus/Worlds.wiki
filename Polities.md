@@ -10,5 +10,5 @@ Polities appear after a few hundred millennia and spawn anywhere with a populati
 
 Polities appear as a single color covering multiple pixels or "cells" which marks its territory. The border cells of a Polity is a lighter version of the main color. There is always a brighter cell inside a Polity. This is called the "Core Cell" and it represents its capital and/or where the Ruler currently lives, etc. Just like real life, Core Cells can move, and you'll see this happen to a Polity very often.
 
-![Multiple Polities in a Middle East heightmap.](https://vignette.wikia.nocookie.net/worlds-history-simulator/images/f/fd/Polities_Middle_East.png/revision/latest?cb=20191013182739)
-_Multiple Polities in a Middle East heightmap._
+![Screenshot](https://vignette.wikia.nocookie.net/worlds-history-simulator/images/f/fd/Polities_Middle_East.png/revision/latest?cb=20191013182739)
+_Multiple Polities in a Middle East [heightmap](https://github.com/Zematus/Worlds/wiki/Heightmaps)._
