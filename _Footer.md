@@ -1,1 +1,1 @@
-[Itch.io](https://drtardigrade.itch.io/worldhistorysim) | [Development Log](https://drtardigrade.itch.io/worldhistorysim/devlog) | [Discord](https://discord.gg/kqYzk57) | [Reddit](https://www.reddit.com/r/worldhistorysim/)
+[Itch.io](https://drtardigrade.itch.io/worldhistorysim) | [Development Log](https://drtardigrade.itch.io/worldhistorysim/devlog) | [Discord](https://discord.gg/kqYzk57) | [Subreddit](https://www.reddit.com/r/worldhistorysim/)
