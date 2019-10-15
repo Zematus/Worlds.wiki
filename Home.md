@@ -1,1 +1,2 @@
-Welcome to the Worlds wiki!
+![banner](https://img.itch.zone/aW1nLzIwMTY1NjAucG5n/original/qoM%2BTE.png)
+Welcome to the Worlds History Simulator wiki! Here we have information on different gameplay mechanics and map tools to help you get started. This is an _open wiki_ so feel free to add pages and make changes to make the wiki better. If you do not know how to make or edit a page, feel free to ask in our [Discord](https://discord.gg/kqYzk57) and someone there can help you. Please make all changes with proper grammar, complete sentences and purely informational, we'd really appreciate it!
