@@ -1,0 +1,3 @@
+Heightmaps are grey-scale maps determining the height of the surface. As long as an image is grey-scale it can be used for loading the height of a world. This can be used to create a Earth map, or any geographical place like Europe, New York, etc.
+
+Remember that the darker the pixel, the lower the height. So make sure that the oceans are black/very dark if you want the heightmap to work properly. However, you can have the ocean as a great plateau if you like.
