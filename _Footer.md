@@ -1,1 +1,2 @@
-[Itch.io](https://drtardigrade.itch.io/worldhistorysim) | [Development Log](https://drtardigrade.itch.io/worldhistorysim/devlog) | [Discord](https://discord.gg/kqYzk57) | [Subreddit](https://www.reddit.com/r/worldhistorysim/)
+Official Pages: [Itch.io](https://drtardigrade.itch.io/worldhistorysim) | [Website](http://humanity-worlds.squarespace.com/) | [Development Log](https://drtardigrade.itch.io/worldhistorysim/devlog) | [Patreon](https://www.patreon.com/DrTardigrade)  
+Communities: [Discord](https://discord.gg/kqYzk57) | [Subreddit](https://www.reddit.com/r/worldhistorysim/)
