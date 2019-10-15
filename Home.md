@@ -5,6 +5,8 @@ Welcome to the Worlds History Simulator wiki! Here we have information on differ
 You can download the game from the [itch.io page](https://drtardigrade.itch.io/worldhistorysim) or play the latest development build by compiling by source using the latest Unity version. **The latest development builds have been tested to not work on Linux (Ubuntu 19.04) or Android (Using OneUI 1.1 on Android 9)**, although it is unknown if it'll work on macOS or iOS if compiled for them or Linux when using [Wine](https://www.winehq.org/). There will be a guide here on the wiki soon™, but currently there's [one on the official site](http://humanity-worlds.squarespace.com/guide).
 
 [//]: # "Need to add a page for compatibility (For PC's and unsupported platforms) and a user guide for the wiki"
+[//]: # "https://github.com/Zematus/Worlds/wiki/Compatibility-Guide"
+[//]: # "https://github.com/Zematus/Worlds/wiki/User-Guide"
 
 ## FAQ
 These are questions posted on the Itch Page
