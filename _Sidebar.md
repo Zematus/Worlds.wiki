@@ -1,4 +1,6 @@
 #### [Home](https://github.com/Zematus/Worlds/wiki)  
+[//]: # "* [Compat Guide](https://github.com/Zematus/Worlds/wiki/Compatibility-Guide)"
+[//]: # "* [User Guide](https://github.com/Zematus/Worlds/wiki/User-Guide)"
 #### Gameplay
 * [Polities](https://github.com/Zematus/Worlds/wiki/Polities)
 #### Maps
