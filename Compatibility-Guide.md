@@ -1,3 +1,33 @@
-_Congrats, you found a secret page!_
+This is the unofficial compatibility guide of the game, we are not quite sure what makes the game play well or bad so here is various results from different users and the official Unity minimum requirements. If you want to submit yours, we reccomend using Speccy to find out what your computer is running.
 
-This is just a placeholder until content get's added.
+## Windows
+| Name | Ver. | OS | GPU | CPU | RAM | Notes |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+| Lapis (Allen/Amy)#6906 | 0.3.2.1 | Windows 10 Home | EVGA GTX 1060 6GB | Intel i7-4770 @ 3.40 GHz | 16 GB DDR3 | Hasn't crashed, takes a little less then a minute to save and load full maps. |
+| Jackson (ip man#8357) | 0.3.2.1 | Windows 10 Home | EVGA GTX 1050ti 6GB | AMD APU (Ryzen 3 3200 G) | 8 GB DDR3 | Rarely crashes, runs well but starts to slow down after 10-15 minutes of gameplay. |
+
+## Android *(Unsupported)*
+| Name | Ver. | OS | Device | Notes |
+| ------------ | ------------ | ------------ | ------------ | ------------ |
+| Lapis (Allen/Amy)#6906 | 0.3.3 Alpha 2 | Android 9 with OneUI 1.1 | Galaxy S10+ | Game starts but is impossible to actually generate or load a world. The progress bar breaks entirely when attempting to. |
+
+## Absolute Minimum Requirements
+**Desktop:**
+- OS: Windows 7 SP1+, macOS 10.12+, Ubuntu 16.04+
+- Graphics card with DX10 (shader model 4.0) capabilities.
+- CPU: SSE2 instruction set support.
+
+**iOS:** *(Unsupported)*
+- iOS 9.0
+
+**Android:** *(Unsupported)*
+- OS: Android 4.1
+- ARMv7 CPU with NEON support or Atom CPU
+- OpenGL ES 2.0 or later.
+
+**WebGL:** *(Unsupported)*
+- Any recent desktop version of Firefox, Chrome, Edge or Safari.
+
+**Universal Windows Platform:** *(Unsupported)*
+- Windows 10
+- Graphics card with DX10 (shader model 4.0) capabilities.
