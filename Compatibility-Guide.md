@@ -1,4 +1,4 @@
-This is the unofficial compatibility guide of the game, we are not quite sure what makes the game play well or bad so here is various results from different users and the official Unity minimum requirements. If you want to submit yours, we reccomend using Speccy to find out what your computer is running.
+This is the unofficial compatibility guide of the game, we are not quite sure what makes the game play well or bad so here is various results from different users and the official Unity minimum requirements. If you want to submit yours, we recommend using [Speccy](https://www.ccleaner.com/speccy) to find out what your computer is running.
 
 ## Windows
 | Name | Ver. | OS | GPU | CPU | RAM | Notes |
