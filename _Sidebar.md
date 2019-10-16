@@ -1,9 +1,12 @@
 #### [Home](https://github.com/Zematus/Worlds/wiki)  
-[//]: # "* [Compat Guide](https://github.com/Zematus/Worlds/wiki/Compatibility-Guide)"
+* [Compatibility Guide](https://github.com/Zematus/Worlds/wiki/Compatibility-Guide)
+
 [//]: # "* [User Guide](https://github.com/Zematus/Worlds/wiki/User-Guide)"
+
 #### Gameplay
 [//]: # "* [Cells](https://github.com/Zematus/Worlds/wiki/Cells)"
 * [Polities](https://github.com/Zematus/Worlds/wiki/Polities)
+
 #### Maps
 * [Heightmaps](https://github.com/Zematus/Worlds/wiki/Heightmaps)
 * [Map Editor](https://github.com/Zematus/Worlds/wiki/Map-Editor)
