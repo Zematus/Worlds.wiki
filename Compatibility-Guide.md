@@ -1,10 +1,8 @@
 This is the unofficial compatibility guide of the game, we are not quite sure what makes the game play well or bad so here is various results from different users and the official Unity minimum requirements. If you want to submit yours, we recommend using [Speccy](https://www.ccleaner.com/speccy) to find out what your computer is running.
 
 ## Windows
-| Name | Ver. | OS | GPU | CPU | RAM | Notes |
-| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
-| Lapis (Allen/Amy)#6906 | 0.3.2.1 | Windows 10 Home | EVGA GTX 1060 6GB | Intel i7-4770 @ 3.40 GHz | 16 GB DDR3 | Hasn't crashed, takes a little less then a minute to save and load full maps. |
-| Jackson (ip man#8357) | 0.3.2.1 | Windows 10 Home | EVGA GTX 1050ti 6GB | AMD APU (Ryzen 3 3200 G) | 8 GB DDR3 | Rarely crashes, runs well but starts to slow down after 10-15 minutes of gameplay. |
+
+![Compatibility Chart](https://i.imgur.com/lOAxv4A.png)
 
 ## Android *(Unsupported)*
 | Name | Ver. | OS | Device | Notes |
