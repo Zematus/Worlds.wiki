@@ -2,7 +2,8 @@ This is the unofficial compatibility guide of the game, we are not quite sure wh
 
 ## Windows
 
-![Compatibility Chart](https://i.imgur.com/lOAxv4A.png)
+[![Compatibility Chart](https://i.imgur.com/lOAxv4A.png)](https://i.imgur.com/lOAxv4A.png)
+_(Click to expand)_
 
 ## Android *(Unsupported)*
 | Name | Ver. | OS | Device | Notes |
