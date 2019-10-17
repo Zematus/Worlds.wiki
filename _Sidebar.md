@@ -1,5 +1,6 @@
 #### [Home](https://github.com/Zematus/Worlds/wiki)  
 * [Compatibility Guide](https://github.com/Zematus/Worlds/wiki/Compatibility-Guide)
+* [Dev Build Guide](https://github.com/Zematus/Worlds/wiki/Dev-Build-Guide)
 
 [//]: # "* [User Guide](https://github.com/Zematus/Worlds/wiki/User-Guide)"
 
