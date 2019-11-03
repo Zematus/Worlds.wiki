@@ -6,6 +6,7 @@
 
 #### Gameplay
 [//]: # "* [Cells](https://github.com/Zematus/Worlds/wiki/Cells)"
+* [Mods](https://github.com/Zematus/Worlds/wiki/Mods)
 * [Polities](https://github.com/Zematus/Worlds/wiki/Polities)
 
 #### Maps
