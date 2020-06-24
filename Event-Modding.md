@@ -3,7 +3,7 @@
 Event modding files are located within the 'Events' folder. To be valid, mod files must have the .json extension and have the following file structure:
 
 -- File Structure --
-
+```
 {
   "events": [ -- list of events --
     {
@@ -11,9 +11,12 @@ Event modding files are located within the 'Events' folder. To be valid, mod fil
       "name":                       -- (required) Name of event
       "target":                     -- (required) Target entity type for the event. Has to be either "group" or "faction"
 
-      "assignOn":                   -- (optional) List of types of situations that would make an event of this type to be assigned to the target. Defaults to "event" (see notes 3)
+      "assignOn":                   -- (optional) List of types of situations that would make an event of this type to be assigned 
+                                       to the target. Defaults to "event" (see notes 3)
 
-      "properties":                 -- (optional) List of PROPERTIES that are available to the event definition. Properties are predefined values and expressions that can be reused in different places within the definition. Please read properties_guide.txt for more details on how to define valid properties
+      "properties":                 -- (optional) List of PROPERTIES that are available to the event definition. Properties are predefined 
+                                       values and expressions that can be reused in different places within the definition. Please read 
+                                       properties_guide.txt for more details on how to define valid properties
 
       "assignmentConditions":       -- (optional) List of BOOLEAN EXPRESSIONS to evaluate before assigning the event to the target. If any of the expressions evaluate to 'false', then the event is not assigned. Please read expressions_guide.txt for more details on how to define valid boolean expressions. NOTE: assignment conditions are also evaluated before triggering an event
 
@@ -30,6 +33,7 @@ Event modding files are located within the 'Events' folder. To be valid, mod fil
     ... -- additional events --
   ]
 }
+```
 
 -- Notes --
 1. List of values must be enclosed within square brackets and separated by commas. Remove any trailing commas on any list enclosed by square brackets, or you'll get a JSON parsing error.
